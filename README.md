@@ -3,7 +3,7 @@
 
 A machine learning project that predicts whether a death in Uganda is climate-sensitive, using each person's age, gender, location, date of death, and daily weather readings.
 
-Built as a capstone project for the Incubator Hub Data Science and Machine Learning programme (Cohort 1).
+Built as a capstone project for the Incubator Hub Data Science and Machine Learning programme.
 
 ## Project Overview
 
