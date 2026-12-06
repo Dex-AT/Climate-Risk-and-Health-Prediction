@@ -1,4 +1,5 @@
-# Climate Risk and Health Prediction
+# Incubator Hub Data Science and Machine Learning
+## Climate Risk and Health Prediction
 
 A machine learning project that predicts whether a death in Uganda is climate-sensitive, using each person's age, gender, location, date of death, and daily weather readings.
 
@@ -57,4 +58,3 @@ The final model is Logistic Regression with C = 1.
 ├── Submission.csv                   # Predictions for the test set
 └── README.md
 ```
-ull name]
