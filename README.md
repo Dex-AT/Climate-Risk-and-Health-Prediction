@@ -53,8 +53,11 @@ The final model is Logistic Regression with C = 1.
 ```
 .
 ├── Climate-Risk-and-Health-Prediction.ipynb   # Full analysis notebook
-├── Train (1).csv                    # Training data
-├── Test.csv                         # Test data
-├── Submission.csv                   # Predictions for the test set
-└── README.md
+├── Project Description.docx                   # Project brief
+├── data_dictionary...                         # [Full file name]: describes each column in the data
+├── downloaded_climate_features_da...          # [Full file name]: climate features used in the analysis
+├── Train (1).csv                              # Training data
+├── Test.csv                                   # Test data
+├── Submission.csv                             # Predictions for the test set
+└── README.md                                  # Project documentation
 ```
