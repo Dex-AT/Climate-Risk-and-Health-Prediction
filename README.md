@@ -1,4 +1,4 @@
-# Group 29: Climate-Sensitive Mortality Prediction
+# Climate Risk and Health Prediction
 
 A machine learning project that predicts whether a death in Uganda is climate-sensitive, using each person's age, gender, location, date of death, and daily weather readings.
 
