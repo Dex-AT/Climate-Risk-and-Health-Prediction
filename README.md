@@ -57,44 +57,4 @@ The final model is Logistic Regression with C = 1.
 ├── Submission.csv                   # Predictions for the test set
 └── README.md
 ```
-
-## Getting Started
-
-### Requirements
-
-- Python 3.9 or newer
-- pandas
-- numpy
-- scikit-learn
-- matplotlib
-- seaborn
-
-Install the dependencies:
-
-```bash
-pip install pandas numpy scikit-learn matplotlib seaborn
-```
-
-### Running the Analysis
-
-1. Clone the repository or download the files.
-2. Make sure `Train (1).csv` and `Test.csv` are in the same folder as the notebook.
-3. Open `Climate-Risk-and-Health-Prediction.ipynb` in Jupyter and run all cells from top to bottom.
-
-Running the final cell creates `Submission.csv` in the same folder.
-
-## Limitations
-
-- At 76.5% validation accuracy, roughly one in four predictions is wrong.
-- The wet and dry season feature uses assumed rainy months for Uganda, not measured rainfall.
-- The data has no wind, humidity, or air quality readings, so heat-related health stress is only partly captured.
-- Location features may not generalise to areas outside the mapped region.
-- The Logistic Regression reached its iteration limit during tuning, so the results should be read as close but not fully converged.
-
-## Team
-
-Group 29, Incubator Hub Data Science and Machine Learning (Cohort 1)
-
-- [Full name]
-- [Full name]
-- [Full name]
+ull name]
